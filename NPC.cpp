@@ -13,37 +13,37 @@ private:
     bool isEnemy = true;
 
 public:
-    unsigned int GetDamage()   // ãåòòåð
+    unsigned int GetDamage()   // Ã£Ã¥Ã²Ã²Ã¥Ã°
     {
         return damage;
     };
 
     unsigned int GetHealth() { return health; };
-    void SetHealth(unsigned int health)   // ñåòòåð
+    void SetHealth(unsigned int health)   // Ã±Ã¥Ã²Ã²Ã¥Ã°
     {
         this->health = health;
     };
 
     virtual void GetInfo() {
-        cout << "Èìÿ: " << name << endl;
-        cout << "Çäîðîâüå: " << health << endl;
-        cout << "Óðîí: " << damage << endl;
-        cout << "Óðîâåíü: " << lvl << endl;
-        cout << "Áðîíÿ: " << armor << endl;
+        cout << "ÃˆÃ¬Ã¿: " << name << endl;
+        cout << "Ã‡Ã¤Ã®Ã°Ã®Ã¢Ã¼Ã¥: " << health << endl;
+        cout << "Ã“Ã°Ã®Ã­: " << damage << endl;
+        cout << "Ã“Ã°Ã®Ã¢Ã¥Ã­Ã¼: " << lvl << endl;
+        cout << "ÃÃ°Ã®Ã­Ã¿: " << armor << endl;
     };
 
-    virtual void Create()   // ñîçäàòü íïñ íåëüçÿ ïîýòîìó îí âèðòóàëüíûé è âåñü êëàññ òîæå
+    virtual void Create()   // Ã±Ã®Ã§Ã¤Ã Ã²Ã¼ Ã­Ã¯Ã± Ã­Ã¥Ã«Ã¼Ã§Ã¿ Ã¯Ã®Ã½Ã²Ã®Ã¬Ã³ Ã®Ã­ Ã¢Ã¨Ã°Ã²Ã³Ã Ã«Ã¼Ã­Ã»Ã© Ã¨ Ã¢Ã¥Ã±Ã¼ ÃªÃ«Ã Ã±Ã± Ã²Ã®Ã¦Ã¥
     {
 
     };
 
     void LvlUp() {
         lvl += 1;
-        cout << name << " ïîâûñèë óðîâåíü ïåðñîíàæà\n";
+        cout << name << " Ã¯Ã®Ã¢Ã»Ã±Ã¨Ã« Ã³Ã°Ã®Ã¢Ã¥Ã­Ã¼ Ã¯Ã¥Ã°Ã±Ã®Ã­Ã Ã¦Ã \n";
         Recalculate();
     };
 
-    void Recalculate()   // êàñòîìèçèðîâàòü äëÿ âîéíà è âîëøåáíèêà çàâèñèìîñòè îò èíòåëëåêòà/ñèëû
+    void Recalculate()   // ÃªÃ Ã±Ã²Ã®Ã¬Ã¨Ã§Ã¨Ã°Ã®Ã¢Ã Ã²Ã¼ Ã¤Ã«Ã¿ Ã¢Ã®Ã©Ã­Ã  Ã¨ Ã¢Ã®Ã«Ã¸Ã¥Ã¡Ã­Ã¨ÃªÃ  Ã§Ã Ã¢Ã¨Ã±Ã¨Ã¬Ã®Ã±Ã²Ã¨ Ã®Ã² Ã¨Ã­Ã²Ã¥Ã«Ã«Ã¥ÃªÃ²Ã /Ã±Ã¨Ã«Ã»
     {
         damage += (1 + lvl * 0.1);
         health += (1 + lvl * 0.1);
